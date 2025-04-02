@@ -1,5 +1,4 @@
-1. 
-# **TEAM INFORMATION*****
+1.  **TEAM INFORMATION**
 
 | SL.NO | STUDENT NAME                 |   STUDENT USN   | ROLL NO |             EMAIL           |
 | 1     | RAIMA JAVALAGI               | 01FE24BME139    | 712     | [01fe24bme139@kletech.ac.in]|
@@ -8,13 +7,11 @@
 |  4    |   SIYON S NANDIKESHWAR       | 01FE24BME003    | 703     |[01fe24bme003@kletech.ac.in] |
 |  5    | SPOORTI SUDHAKAR HALABHAVI   |  01FE24BME023   | 722     |[01fe24bme023@kletech.ac.in] |
 
-## 2.2 INTRODUCTION
+ **2.2 INTRODUCTION**
 
 
-Hi there!! We’re thrilled to welcome you to this exciting and innovative project. Our project is Piggy Bank, designed to revolutionize the way we save and manage money with a touch of intelligence and fun.
-Our project begins with an introduction to the__ Piggy Bank—a modern, tech-savvy solution to encourage the habit of saving, especially for younger users or tech enthusiasts. We then dive into its objectives, functions, and constraints, detailing how this smart device monitors, calculates, and motivates savings.
-Through the journey of this project, we explore its functional design with the help of a function tree, morphological chart, and concept designs, culminating in a fully realized model. By the end, we shine a light on how this  Piggy Bank is not just a device but a step forward in fostering financial awareness and discipline.
-So, come on in, and let’s discover this amazing and innovative project together!
-***
-
+Hello there!! We are excited to have you on board with this fresh and exciting project. Our project is Piggy Bank, which is set to transform the way we save and keep money with a dash of fun and intelligence.
+Our project starts off with the introduction of the__ Piggy Bank—a new, high-tech tool to help adopt the habit of saving, primarily for the youth or technophile users. We then explore its goals, activities, and limitations, describing how this smart tool tracks, computes, and reminds one of saving.
+In the process of this project, we take a closer look at its functional design through a function tree, morphological chart, and concept designs to lead us to a complete model. Along the way, we bring to light how this Piggy Bank is more than an instrument but an evolution towards cultivating money awareness and responsibility.
+Then, welcome in, and let us explore this great and revolutionary project together!
 ***
