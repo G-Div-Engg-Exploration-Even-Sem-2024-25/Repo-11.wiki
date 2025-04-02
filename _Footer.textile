@@ -1,5 +1,5 @@
 1. 
-# TEAM INFORMATION*****
+# **TEAM INFORMATION*****
 
 | SL.NO | STUDENT NAME                 |   STUDENT USN   | ROLL NO |             EMAIL           |
 | 1     | RAIMA JAVALAGI               | 01FE24BME139    | 712     | [01fe24bme139@kletech.ac.in]|
@@ -8,7 +8,7 @@
 |  4    |   SIYON S NANDIKESHWAR       | 01FE24BME003    | 703     |[01fe24bme003@kletech.ac.in] |
 |  5    | SPOORTI SUDHAKAR HALABHAVI   |  01FE24BME023   | 722     |[01fe24bme023@kletech.ac.in] |
 
-##  2.2 INTRODUCTION
+## 2.2 INTRODUCTION
 
 
 Hi there!! We’re thrilled to welcome you to this exciting and innovative project. Our project is Piggy Bank, designed to revolutionize the way we save and manage money with a touch of intelligence and fun.
