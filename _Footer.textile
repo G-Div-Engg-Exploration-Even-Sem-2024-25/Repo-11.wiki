@@ -1,6 +1,5 @@
 1. 
-***
-# TEAM INFORMATION
+# TEAM INFORMATION*****
 
 | SL.NO | STUDENT NAME                 |   STUDENT USN   | ROLL NO |             EMAIL           |
 | 1     | RAIMA JAVALAGI               | 01FE24BME139    | 712     | [01fe24bme139@kletech.ac.in]|
@@ -12,10 +11,10 @@
 ##  2.2 INTRODUCTION
 
 
-Hi there!! We’re thrilled to welcome you to this exciting and innovative project. Our project is Smart Piggy Bank, designed to revolutionize the way we save and manage money with a touch of intelligence and fun.
-Our project begins with an introduction to the Smart Piggy Bank—a modern, tech-savvy solution to encourage the habit of saving, especially for younger users or tech enthusiasts. We then dive into its objectives, functions, and constraints, detailing how this smart device monitors, calculates, and motivates savings.
-Through the journey of this project, we explore its functional design with the help of a function tree, morphological chart, and concept designs, culminating in a fully realized model. By the end, we shine a light on how this Smart Piggy Bank is not just a device but a step forward in fostering financial awareness and discipline.
-So,## ##  come on in, and let’s discover this amazing and innovative project together!
+Hi there!! We’re thrilled to welcome you to this exciting and innovative project. Our project is Piggy Bank, designed to revolutionize the way we save and manage money with a touch of intelligence and fun.
+Our project begins with an introduction to the__ Piggy Bank—a modern, tech-savvy solution to encourage the habit of saving, especially for younger users or tech enthusiasts. We then dive into its objectives, functions, and constraints, detailing how this smart device monitors, calculates, and motivates savings.
+Through the journey of this project, we explore its functional design with the help of a function tree, morphological chart, and concept designs, culminating in a fully realized model. By the end, we shine a light on how this  Piggy Bank is not just a device but a step forward in fostering financial awareness and discipline.
+So, come on in, and let’s discover this amazing and innovative project together!
 ***
 
 ***
