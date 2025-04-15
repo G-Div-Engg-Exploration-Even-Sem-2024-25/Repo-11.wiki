@@ -18,4 +18,4 @@ Our approach will include classifying the objectives, functions, and constraints
 Join us as we explore this innovative project, and let’s work together to craft a Piggy Bank that inspires saving and transforms the traditional coin-saving experience into a meaningful journey!
 
 
-[Previous]() |[Next]("Gathering Pertinent Information")
+[Previous]() |[Next](https://github.com/G-Div-Engg-Exploration-Even-Sem-2024-25/Repo-11/wiki/Gathering-Pertinent--Information)
