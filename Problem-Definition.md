@@ -37,7 +37,8 @@
 
 **Problem defintion version 1.1:**
 
-
+Design an automatic coin-sorting machine that accurately sorts Indian coins while being portable, user-friendly, and energy-efficient. It should be compact and built with sustainable materials 
+and require minimal maintenance.
 
 
 
@@ -56,7 +57,8 @@
 **Problem definition version 1.2:**
 
 
-
+Design an automatic coin-sorting machine that accurately sorts Indian coins while being portable, user-friendly, and energy-efficient. The machine should be compact, weigh under 3 kg, 
+cost no more than ₹5,000, hold up to 500 coins, and operate under 60 dB.
 
 
 
@@ -74,7 +76,10 @@
 
 **Problem definition version 1.3:**
 
-
+Design an automatic coin-sorting machine that accurately sorts Indian coins while being portable, user-friendly, and energy-efficient. The machine should be compact,
+ weigh under 3 kg, cost no more than ₹5,000, hold up to 500 coins, and operate under 60 dB. It should accept mixed coins through a hopper, differentiate and sort them 
+accurately, and display the total value of sorted coins in real-time and indicate when sorting is completed. Additionally, it should detect jams, notify the user in case of errors,
+ and include a manual override feature for emergencies.
 
 
 
