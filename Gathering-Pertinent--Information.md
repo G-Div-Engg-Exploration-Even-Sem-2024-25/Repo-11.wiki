@@ -28,4 +28,4 @@
 ![WhatsApp Image 2025-03-24 at 21 30 13_5f18aad8](https://github.com/user-attachments/assets/496be159-54ad-48b2-9fbe-24ad8915a175)
 
 
-[Previous](01-Introduction) | [Next](03-Functions)
+[Previous](https://github.com/G-Div-Engg-Exploration-Even-Sem-2024-25/Repo-11/wiki/TEAM-INFORMATION) | [Next](https://github.com/G-Div-Engg-Exploration-Even-Sem-2024-25/Repo-11/wiki/Problem-Definition)
