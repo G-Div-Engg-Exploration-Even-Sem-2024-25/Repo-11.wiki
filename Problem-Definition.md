@@ -83,7 +83,7 @@ accurately, and display the total value of sorted coins in real-time and indicat
 
 
 
-
+[Previous]() | [Next](https://github.com/G-Div-Engg-Exploration-Even-Sem-2024-25/Repo-11/wiki/Concept-Generation)
 
 
 
