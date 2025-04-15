@@ -1,3 +1,16 @@
+**NEED STATEMENT**
+
+| **Serial Number** | **Electronic Part** | **Mechanism**                                                                                 |
+|-------------------|---------------------|---------------------------------------------------------------------------------------------|
+| 1                 | Stepper Motor       | Stepper motors move in small, discrete steps, providing precise control for positioning tasks. |
+| 2                 | LCD Display         | LCD displays use liquid crystals to modulate light and show text, numbers, or graphics.       |
+| 3                 | Resistor            | Resistors regulate electrical current, protecting circuits and ensuring proper voltage levels. |
+| 4                 | Arduino             | Arduino is a microcontroller used for prototyping, supporting sensors, motors, and displays.  |
+| 5                 | Sensor              | Sensors detect physical inputs like light or temperature and convert them into electrical signals. |
+
+
+
+
 **REFERENCE LINKS**
 
 
